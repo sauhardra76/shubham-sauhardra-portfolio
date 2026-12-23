@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://shubham-sauhardra.vercel.app/sitemap.xml
+Sitemap: https://shubhamcodes.dpdns.org/sitemap.xml

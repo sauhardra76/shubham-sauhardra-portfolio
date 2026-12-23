@@ -147,7 +147,7 @@ export const Footer: React.FC = () => {
             <p className="text-xs text-slate-400 leading-relaxed">
               Available for contract development, enterprise CRM customization, Android mobile solutions, and ongoing IT support.
             </p>
-            <div className="pt-1">
+            <div className="pt-1 flex flex-col gap-2">
               <a
                 href="#contact"
                 className="text-xs text-sky-400 hover:text-sky-300 font-mono inline-flex items-center gap-1 cursor-pointer"
@@ -155,6 +155,16 @@ export const Footer: React.FC = () => {
                 <span>Start a Project Consultation</span>
                 <span>→</span>
               </a>
+              {personal.websiteUrl && (
+                <a
+                  href={personal.websiteUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-xs text-slate-400 hover:text-sky-300 font-mono inline-flex items-center gap-1.5 transition-colors"
+                >
+                  <span>{personal.websiteUrl.replace(/^https?:\/\//, '')}</span>
+                </a>
+              )}
             </div>
           </div>
         </div>

@@ -20,6 +20,7 @@ export interface PersonalInfo {
   email: string; // e.g. "shubham@example.com"
   whatsappNumber: string; // e.g. "919876543210" (country code + number without plus for wa.me)
   linkedInUrl: string; // e.g. "https://www.linkedin.com/in/shubham-sauhardra"
+  websiteUrl?: string; // e.g. "https://shubhamcodes.dpdns.org"
   profilePhotoUrl: string; // optional path to photo, e.g. "/images/profile.jpg"
   location: string; // optional location, e.g. "India"
 }
@@ -114,6 +115,7 @@ export const PORTFOLIO_DATA: {
     email: "sauhardra76@gmail.com",
     whatsappNumber: "917870903071",
     linkedInUrl: "https://www.linkedin.com/in/shubham-sauhardra-0a20421b9?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+    websiteUrl: "https://shubhamcodes.dpdns.org",
     profilePhotoUrl: "",
     location: "India"
   },

@@ -52,6 +52,21 @@ Open `http://localhost:3000` or the URL printed in your terminal.
    - Go to **Settings** > **Pages**.
    - Under **Build and deployment**, select **GitHub Actions** (or deploy directly from the `main` branch or a `gh-pages` branch using `gh-pages` package: `npx gh-pages -d dist`).
 
+### Custom Domain (`shubhamcodes.dpdns.org`)
+
+`public/CNAME` is pre-configured with `shubhamcodes.dpdns.org` and copied into `dist/CNAME` during builds.
+
+To finish linking the domain at your DNS provider (`dpdns.org` / DigitalPlat):
+1. Add a **CNAME** record:
+   - **Host / Name**: `shubhamcodes` (or `@` if using a provider that flattens apex records)
+   - **Target / Value**: `sauhardra76.github.io`
+2. If your DNS provider requires **A** records for the subdomain/apex, point it to GitHub Pages IPs:
+   - `185.199.108.153`
+   - `185.199.109.153`
+   - `185.199.110.153`
+   - `185.199.111.153`
+3. In GitHub repo **Settings** > **Pages** > **Custom domain**, enter `shubhamcodes.dpdns.org`, click **Save**, and enable **Enforce HTTPS** once DNS propagates.
+
 ---
 
 ## 🛠️ Project Structure

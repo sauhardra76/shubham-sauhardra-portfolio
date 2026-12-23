@@ -442,7 +442,7 @@ export function generatePortfolioPdf(): void {
 
   // Section: Inquiry & Contact Info
   doc.setFillColor(navy.r, navy.g, navy.b);
-  doc.roundedRect(margin, y, contentWidth, 38, 2, 2, 'F');
+  doc.roundedRect(margin, y, contentWidth, 46, 2, 2, 'F');
 
   doc.setFont('helvetica', 'bold');
   doc.setFontSize(11);
@@ -473,6 +473,10 @@ export function generatePortfolioPdf(): void {
   }
   if (personal.linkedInUrl) {
     doc.text(`LinkedIn: in/shubham-sauhardra (https://www.linkedin.com/in/shubham-sauhardra-0a20421b9)`, margin + 6, contactY);
+    contactY += 5;
+  }
+  if (personal.websiteUrl) {
+    doc.textWithLink(`Website: ${personal.websiteUrl}`, margin + 6, contactY, { url: personal.websiteUrl });
     contactY += 5;
   }
 
